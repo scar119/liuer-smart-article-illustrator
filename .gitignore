@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+
+# Config files (user-specific)
+.smart-illustrator/
+
+# Generated images
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
